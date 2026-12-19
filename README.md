@@ -9,15 +9,15 @@ This collection serves as the primary repository of external resources/datasets 
 |     **Datasets**     | **Count** |
 | -------------------- | --------- |
 | Common Web Attack    | 76      |
-| CVEs                 | 4893      |
-| Bad IP Address       | 25013      |
+| CVEs                 | 4904      |
+| Bad IP Address       | 26039      |
 | Bad Referrer         | 7116      |
 | Bad Crawler          | 1741      |
 | Directory Bruteforce | 5384      |
-|       **Total**      | **44223**      |
+|       **Total**      | **45260**      |
 
 > [!NOTE]
-> Last updated at **Fri Dec 18 03:20:51 UTC 2026**.
+> Last updated at **Sat Dec 19 03:14:55 UTC 2026**.
 
 ## Contributions
 
